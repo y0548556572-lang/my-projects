@@ -1,0 +1,172 @@
+/* הגדרות כלליות ואיפוס */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* מיכל ראשי */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* כותרת האתר (Header) */
+header {
+    background: linear-gradient(135deg, #1a237e, #0d47a1);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+.header-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.header-container p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* כותרות קטגוריה */
+.section-title {
+    width: 100%;
+    margin: 40px 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #0d47a1;
+    color: #1a237e;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.section-title span {
+    font-size: 2rem;
+}
+
+/* גריד הכרטיסים */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+/* עיצוב כרטיס בודד */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-top: 6px solid #ccc; /* צבע ברירת מחדל שנדרס ע"י ה-Inline Style */
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+    color: #1a237e;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #555;
+    flex-grow: 1;
+}
+
+/* כפתור חזרה בדפים פנימיים */
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #0d47a1;
+    font-weight: bold;
+    margin-bottom: 30px;
+    transition: color 0.2s;
+}
+
+.back-btn:hover {
+    color: #1a237e;
+}
+
+/* עיצוב דף מאמר פנימי */
+.article-content {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    margin-top: 20px;
+}
+
+.article-content h2, .article-content h3 {
+    color: #1a237e;
+    margin: 25px 0 15px;
+}
+
+.article-content ul, .article-content ol {
+    margin-right: 25px;
+    margin-bottom: 20px;
+}
+
+.article-content li {
+    margin-bottom: 10px;
+}
+
+/* Footer - תחתית האתר */
+footer {
+    background-color: #263238;
+    color: #cfd8dc;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+}
+
+/* התאמה למובייל */
+@media (max-width: 768px) {
+    .header-container h1 {
+        font-size: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .projects-grid {
+        grid-template-columns: 1fr; /* כרטיס אחד בשורה בטלפון */
+    }
+    
+    .article-content {
+        padding: 20px;
+    }
+}

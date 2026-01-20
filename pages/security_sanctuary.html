@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>המצור על ציון | מפלט</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <style>
+        .danger-banner {
+            background: linear-gradient(135deg, #e65100, #bf360c);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(230, 81, 0, 0.3);
+        }
+        .threat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .threat-card {
+            background: #fff3e0;
+            border: 1px solid #ffcc80;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 4px solid #e65100;
+        }
+        .halacha-box {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 30px 0;
+            position: relative;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .halacha-box::before {
+            content: '📜';
+            position: absolute;
+            top: -20px;
+            right: 20px;
+            font-size: 3em;
+            background: #f4f6f7;
+            padding: 0 10px;
+        }
+        .mental-health {
+            background: #eceff1;
+            border-right: 5px solid #546e7a;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        .cta-escape {
+            background: #212121;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .cta-escape h2 { color: #ffab91; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>המצור על ציון</h1>
+            <p>חובת האדם להציל את גופו ואת נפשו קודמת לכל שיקול אחר</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <a href="../index.html" class="back-btn">
+            <span class="material-icons-round">arrow_forward</span> חזרה לראשי
+        </a>
+
+        <article class="article-content">
+            
+            <div class="danger-banner">
+                <h2><span class="material-icons-round" style="vertical-align: middle;">warning</span> מציאות בלתי אפשרית</h2>
+                <p>ישראל מוקפת בטבעת אש. ההלכה קובעת: במקום סכנה – לא סומכים על הנס. חובת ההצלה האישית גוברת על הכל.</p>
+            </div>
+
+            <div class="threat-grid">
+                <div class="threat-card">
+                    <h3><span class="material-icons-round" style="vertical-align: middle;">rocket</span> האיום הקיומי</h3>
+                    <p>נשק גרעיני וטילים מדויקים המכסים כל נקודה ומכוונים למרכזי האוכלוסייה.</p>
+                </div>
+                <div class="threat-card">
+                    <h3><span class="material-icons-round" style="vertical-align: middle;">security</span> האויב מבפנים</h3>
+                    <p>הערים החרדיות מוקפות בכפרים עוינים. הסכנה להתפרצות אלימה בתוככי הערים היא מוחשית ומיידית.</p>
+                </div>
+                <div class="threat-card">
+                    <h3><span class="material-icons-round" style="vertical-align: middle;">my_location</span> העורף הוא החזית</h3>
+                    <p>אין יותר "מקום בטוח". כל אדם הוא מטרה לגיטימית בעיני האויב.</p>
+                </div>
+            </div>
+
+            <div class="halacha-box">
+                <h2>האם מותר להסתכן עבור "יישוב הארץ"?</h2>
+                <p>יש הטוענים: "ה' שומר על ארץ ישראל". אך הרמב"ם והפוסקים לימדונו: <strong>"אין סומכין על הנס"</strong>.</p>
+                <p>הכלל של "וחי בהם" קובע שהחיים קודמים למצוות. כאשר אדם רואה שקיר נוטה ליפול – חובתו האישית לברוח. גדולי ישראל ברחו מאירופה ערב השואה כי הבינו שהקרקע בוערת. מי שנשאר בגלל שאננות – שילם בחייו.</p>
+            </div>
+
+            <div class="mental-health">
+                <h3><span class="material-icons-round" style="vertical-align: middle;">psychology</span> הזכות לחיות בשקט</h3>
+                <p>החיים תחת איום מתמיד אינם רק סכנה פיזית, הם פגיעה אנושה בנפש. המתח, החרדה והדריכות שוחקים את הנפש ומונעים "יישוב הדעת". המעבר לחו"ל הוא אקט של אחריות אישית: הבחירה לחיות במקום שבו הדם היהודי אינו הפקר.</p>
+            </div>
+
+            <div class="cta-escape">
+                <h2><span class="material-icons-round" style="vertical-align: middle;">flight_takeoff</span> "ובחרת בחיים"</h2>
+                <p>אל תחכו לרגע האחרון. ההיסטוריה שופטת בחומרה את מי שנשאר כשהכתובת הייתה על הקיר.</p>
+                <p>נצלו את חלון ההזדמנויות כדי להכין לכם מקום מבטחים.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer>
+        <p>כל הזכויות שמורות ליוסף מנחם &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
